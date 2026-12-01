@@ -10,7 +10,7 @@ let package = Package(
     ],
     dependencies: [
         // Argon2id only (ADR-0006). An exact pin; check its licence (ISC) before bumping.
-        .package(url: "https://github.com/jedisct1/swift-sodium.git", exact: "0.11.0")
+        .package(url: "https://github.com/jedisct1/swift-sodium.git", exact: "0.12.0")
     ],
     targets: [
         .target(
